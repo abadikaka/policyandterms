@@ -12,7 +12,7 @@ const C={
     "home": {
       "eye": "BABYSTORIES 3.0 PREVIEW",
       "title": "Your voice. Their bedtime.",
-      "intro": "Coming in version 3.0: 55 illustrated English-language books, Family Voices, Read Together, Dream Journeys and local bedtime routines. Check the App Store for the version currently available.",
+      "intro": "Coming in version 3.0: 65 illustrated English-language books, Family Voices, Read Together, Dream Journeys and local bedtime routines. Check the App Store for the version currently available.",
       "features": [
         [
           "Every story included",
@@ -122,7 +122,7 @@ const C={
     "home": {
       "eye": "ตัวอย่าง BABYSTORIES 3.0",
       "title": "เสียงของคุณ นิทานก่อนนอนของลูก",
-      "intro": "เวอร์ชัน 3.0 ที่กำลังจะมามีนิทานภาพภาษาอังกฤษ 55 เรื่อง เสียงอ่านของครอบครัว การอ่านร่วมกัน และกิจวัตรก่อนนอน โปรดตรวจสอบรุ่นที่เปิดให้ดาวน์โหลดใน App Store",
+      "intro": "เวอร์ชัน 3.0 ที่กำลังจะมามีนิทานภาพภาษาอังกฤษ 65 เรื่อง เสียงอ่านของครอบครัว การอ่านร่วมกัน และกิจวัตรก่อนนอน โปรดตรวจสอบรุ่นที่เปิดให้ดาวน์โหลดใน App Store",
       "features": [
         [
           "รวมทุกเรื่อง",
@@ -232,7 +232,7 @@ const C={
     "home": {
       "eye": "PRATINJAU BABYSTORIES 3.0",
       "title": "Suara Anda. Cerita sebelum tidurnya.",
-      "intro": "Versi 3.0 mendatang: 55 cerita bergambar berbahasa Inggris, Family Voices, Read Together, Dream Journeys dan rutinitas lokal. Periksa App Store untuk versi yang tersedia.",
+      "intro": "Versi 3.0 mendatang: 65 cerita bergambar berbahasa Inggris, Family Voices, Read Together, Dream Journeys dan rutinitas lokal. Periksa App Store untuk versi yang tersedia.",
       "features": [
         [
           "Semua cerita termasuk",
@@ -342,7 +342,7 @@ const C={
     "home": {
       "eye": "BABYSTORIES 3.0 プレビュー",
       "title": "あなたの声で、おやすみの物語。",
-      "intro": "近日公開の3.0には英語の絵本55冊、家族の録音、Read Together、Dream Journeys、就寝ルーティンが含まれます。現在の配信バージョンはApp Storeでご確認ください。",
+      "intro": "近日公開の3.0には英語の絵本65冊、家族の録音、Read Together、Dream Journeys、就寝ルーティンが含まれます。現在の配信バージョンはApp Storeでご確認ください。",
       "features": [
         [
           "すべての物語を収録",
