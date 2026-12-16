@@ -10,13 +10,13 @@ const C={
       "Terms"
     ],
     "home": {
-      "eye": "BABYSTORIES 3.0 PREVIEW",
+      "eye": "BABYSTORIES",
       "title": "Your voice. Their bedtime.",
-      "intro": "Coming in version 3.0: 65 illustrated English-language books, Family Voices, Read Together, Dream Journeys and local bedtime routines. Check the App Store for the version currently available.",
+      "intro": "Read illustrated English stories offline, record a familiar voice, or settle in with a Dream Journey. Choose a book together and save your favorites for tomorrow.",
       "features": [
         [
           "Every story included",
-          "3.0 includes the full library with the app purchase. No in-app purchases; existing owners keep access."
+          "One purchase includes every story and bedtime tool. No subscriptions, in-app purchases, or ads. Existing owners keep full access."
         ],
         [
           "A voice they know",
@@ -30,7 +30,7 @@ const C={
     },
     "privacy": {
       "title": "Privacy Policy",
-      "intro": "Updated November 25, 2026. The 3.0 provisions apply when you install 3.0 or later. Earlier-version processing is explained below. BabyStories is parent-directed; children do not need an account.",
+      "intro": "Updated December 12, 2026. This policy covers BabyStories 3.0 and later. Earlier-version processing is explained below. BabyStories is designed for parents. Children do not need an account.",
       "sections": [
         [
           "Local family data",
@@ -50,7 +50,7 @@ const C={
         ],
         [
           "Purchases and tracking",
-          "Apple handles the paid app transaction; we do not receive payment-card details. 3.0 contains no RevenueCat SDK, purchase flow, advertising SDK or third-party analytics, and uploads no purchase identifiers to us. No information is sold or used for cross-app tracking."
+          "Apple handles your purchase. We do not receive payment card details. BabyStories 3.0 and later include no RevenueCat SDK, purchase flow, advertising SDK or third-party analytics, and upload no purchase identifiers to us. No information is sold or used for cross-app tracking."
         ],
         [
           "Earlier releases and Story Wishes",
@@ -68,11 +68,11 @@ const C={
       "sections": [
         [
           "Record and listen",
-          "In 3.0 open Family Voices, pass the parent check, add a voice, choose a story, record and save a page. Change microphone permission in iOS Settings. Unrecorded pages use built-in narration. Backgrounding stops recording; save or retake the interrupted take."
+          "Open Family Voices, pass the parent check, add a voice, choose a story, record and save a page. Change microphone permission in iOS Settings. Unrecorded pages use built-in narration. If you leave the app during a recording, you can save it or try again when you return."
         ],
         [
           "Existing owners and earlier subscriptions",
-          "3.0 does not charge existing owners again. Updating does not itself cancel an earlier subscription. Manage renewal in Settings > Apple Account > Subscriptions. Apple handles billing and refund decisions. Older versions may still show Restore Purchases."
+          "Already have BabyStories? Update the app with the same Apple Account. You can keep reading without another purchase. Annual and Lifetime Premium are no longer sold. Check any remaining subscription period in Settings under your Apple Account, then Subscriptions. Apple handles billing and refunds."
         ],
         [
           "Changing devices",
@@ -80,13 +80,13 @@ const C={
         ],
         [
           "Reminders and old requests",
-          "Enable notifications in iOS Settings. Widgets use locally saved snapshots. New Story Wishes end in 3.0; saved local drafts remain viewable, exportable and deletable. Email support to delete content previously submitted to a server."
+          "Enable notifications in iOS Settings. Widgets use locally saved snapshots. Story Wishes closed in version 3.0. You can still view, export or delete drafts saved on your device. Email support to delete content previously submitted to a server."
         ]
       ]
     },
     "terms": {
       "title": "Terms of Use",
-      "intro": "3.0 terms apply when you install 3.0 or later. Earlier purchases remain governed by the terms Apple showed at purchase.",
+      "intro": "These terms apply to BabyStories 3.0 and later. Earlier purchases remain governed by the terms Apple showed at purchase.",
       "sections": [
         [
           "Apple agreement",
@@ -94,7 +94,7 @@ const C={
         ],
         [
           "Purchase and access",
-          "3.0 includes the library and tools with the app purchase, without in-app purchases. The localized price displayed by Apple controls. Existing owners keep access without buying again. Installing an update does not cancel an earlier subscription."
+          "The App Store shows the one-time price in your region. The purchase includes the full library and all bedtime tools. Existing owners keep access. Earlier purchases remain subject to the terms in effect at purchase."
         ],
         [
           "Recordings and parent-guided use",
@@ -120,13 +120,13 @@ const C={
       "ข้อกำหนด"
     ],
     "home": {
-      "eye": "ตัวอย่าง BABYSTORIES 3.0",
+      "eye": "BABYSTORIES",
       "title": "เสียงของคุณ นิทานก่อนนอนของลูก",
-      "intro": "เวอร์ชัน 3.0 ที่กำลังจะมามีนิทานภาพภาษาอังกฤษ 65 เรื่อง เสียงอ่านของครอบครัว การอ่านร่วมกัน และกิจวัตรก่อนนอน โปรดตรวจสอบรุ่นที่เปิดให้ดาวน์โหลดใน App Store",
+      "intro": "อ่านนิทานภาพภาษาอังกฤษแบบออฟไลน์ อัดเสียงคนในครอบครัว หรือผ่อนคลายไปกับ Dream Journeys เลือกนิทานด้วยกันแล้วเก็บเรื่องโปรดไว้อ่านคืนถัดไป",
       "features": [
         [
           "รวมทุกเรื่อง",
-          "3.0 รวมคลังในการซื้อแอป ไม่มีการซื้อภายในแอป ผู้ใช้เดิมยังเข้าถึงได้"
+          "ซื้อแอปครั้งเดียว อ่านได้ทุกเรื่องและใช้ได้ทุกฟีเจอร์ ไม่มีค่าสมาชิก การซื้อภายในแอป หรือโฆษณา ผู้ใช้เดิมใช้งานต่อได้ครบทุกฟีเจอร์"
         ],
         [
           "เสียงที่คุ้นเคย",
@@ -140,7 +140,7 @@ const C={
     },
     "privacy": {
       "title": "นโยบายความเป็นส่วนตัว",
-      "intro": "ปรับปรุง 25 พฤศจิกายน 2026 ข้อกำหนด 3.0 ใช้เมื่อติดตั้ง 3.0 ขึ้นไป ส่วนรุ่นก่อนอธิบายการประมวลผลเดิม แอปให้ผู้ปกครองดูแล เด็กไม่ต้องมีบัญชี",
+      "intro": "ปรับปรุง 12 ธันวาคม 2026 ข้อกำหนด 3.0 ใช้เมื่อติดตั้ง 3.0 ขึ้นไป ส่วนรุ่นก่อนอธิบายการประมวลผลเดิม แอปให้ผู้ปกครองดูแล เด็กไม่ต้องมีบัญชี",
       "sections": [
         [
           "ข้อมูลในอุปกรณ์",
@@ -182,7 +182,7 @@ const C={
         ],
         [
           "ผู้ใช้เดิมและสมาชิก",
-          "3.0 ไม่เรียกเก็บผู้ใช้เดิมอีก การอัปเดตไม่ยกเลิกสมาชิกเก่าโดยอัตโนมัติ จัดการใน Settings > Apple Account > Subscriptions Apple ดูแลการเรียกเก็บและคืนเงิน รุ่นเก่าอาจยังมี Restore Purchases"
+          "หากมี BabyStories อยู่แล้ว ให้อัปเดตแอปด้วยบัญชี Apple เดิมได้โดยไม่ต้องซื้อซ้ำ เราหยุดจำหน่าย Annual Premium และ Lifetime Premium แล้ว ตรวจสอบระยะเวลาสมาชิกที่เหลือได้ที่การตั้งค่า เลือกบัญชี Apple แล้วเลือกการสมัครรับ Apple ดูแลการเรียกเก็บเงินและการคืนเงิน"
         ],
         [
           "เปลี่ยนอุปกรณ์",
@@ -204,7 +204,7 @@ const C={
         ],
         [
           "การซื้อและสิทธิ์",
-          "3.0 รวมคลังและเครื่องมือในการซื้อแอป ไม่มีการซื้อภายในแอป ใช้ราคาท้องถิ่นที่ Apple แสดง ผู้ใช้เดิมไม่ต้องซื้ออีก การอัปเดตไม่ยกเลิกสมาชิกเดิมโดยอัตโนมัติ"
+          "App Store จะแสดงราคาซื้อครั้งเดียวสำหรับภูมิภาคของคุณ การซื้อครอบคลุมนิทานทุกเรื่องและเครื่องมือก่อนนอนทั้งหมด ผู้ใช้เดิมยังคงมีสิทธิ์ใช้งาน การซื้อก่อนหน้านี้อยู่ภายใต้เงื่อนไข ณ เวลาที่ซื้อ"
         ],
         [
           "เสียงและผู้ปกครอง",
@@ -230,13 +230,13 @@ const C={
       "Ketentuan"
     ],
     "home": {
-      "eye": "PRATINJAU BABYSTORIES 3.0",
+      "eye": "BABYSTORIES",
       "title": "Suara Anda. Cerita sebelum tidurnya.",
-      "intro": "Versi 3.0 mendatang: 65 cerita bergambar berbahasa Inggris, Family Voices, Read Together, Dream Journeys dan rutinitas lokal. Periksa App Store untuk versi yang tersedia.",
+      "intro": "Baca cerita bergambar berbahasa Inggris tanpa internet, rekam suara keluarga, atau bersantai dengan Dream Journeys. Pilih buku bersama dan simpan cerita favorit untuk besok.",
       "features": [
         [
           "Semua cerita termasuk",
-          "3.0 menyertakan seluruh koleksi dalam pembelian aplikasi, tanpa pembelian dalam aplikasi. Pemilik lama tetap mendapat akses."
+          "Beli sekali untuk menikmati semua cerita dan fitur sebelum tidur. Tanpa langganan, pembelian dalam aplikasi, atau iklan. Pengguna lama tetap mendapat akses penuh."
         ],
         [
           "Suara yang dikenal",
@@ -250,7 +250,7 @@ const C={
     },
     "privacy": {
       "title": "Kebijakan Privasi",
-      "intro": "Diperbarui 25 November 2026. Ketentuan 3.0 berlaku setelah memasang 3.0 atau lebih baru. Bagian versi lama menjelaskan pemrosesan sebelumnya. Anak tidak perlu akun; orang tua mengelola aplikasi.",
+      "intro": "Diperbarui 12 Desember 2026. Ketentuan 3.0 berlaku setelah memasang 3.0 atau lebih baru. Bagian versi lama menjelaskan pemrosesan sebelumnya. Anak tidak perlu akun; orang tua mengelola aplikasi.",
       "sections": [
         [
           "Data lokal",
@@ -292,7 +292,7 @@ const C={
         ],
         [
           "Pemilik lama dan langganan",
-          "3.0 tidak menagih pemilik lama lagi. Pembaruan tidak otomatis membatalkan langganan. Kelola di Pengaturan > Akun Apple > Langganan. Apple menangani tagihan dan keputusan refund. Versi lama mungkin masih menampilkan Pulihkan Pembelian."
+          "Sudah memiliki BabyStories? Perbarui aplikasi dengan Akun Apple yang sama tanpa membeli lagi. Annual Premium dan Lifetime Premium tidak lagi dijual. Untuk memeriksa sisa masa langganan, buka Pengaturan, pilih Akun Apple, lalu Langganan. Apple menangani tagihan dan pengembalian dana."
         ],
         [
           "Ganti perangkat",
@@ -314,7 +314,7 @@ const C={
         ],
         [
           "Pembelian dan akses",
-          "3.0 menyertakan koleksi dan alat tidur dengan pembelian aplikasi, tanpa pembelian dalam aplikasi. Harga lokal Apple berlaku. Pemilik lama tidak membeli lagi. Pembaruan tidak otomatis membatalkan langganan terdahulu."
+          "App Store menampilkan harga pembelian satu kali sesuai wilayah Anda. Pembelian mencakup seluruh koleksi dan fitur sebelum tidur. Pengguna lama tetap memiliki akses. Pembelian sebelumnya mengikuti ketentuan yang berlaku saat itu."
         ],
         [
           "Rekaman dan orang tua",
@@ -340,13 +340,13 @@ const C={
       "利用規約"
     ],
     "home": {
-      "eye": "BABYSTORIES 3.0 プレビュー",
+      "eye": "BABYSTORIES",
       "title": "あなたの声で、おやすみの物語。",
-      "intro": "近日公開の3.0には英語の絵本65冊、家族の録音、Read Together、Dream Journeys、就寝ルーティンが含まれます。現在の配信バージョンはApp Storeでご確認ください。",
+      "intro": "英語の絵本をオフラインで読んだり、家族の声で読み聞かせを録音したり、Dream Journeysでくつろいだり。今夜の一冊を一緒に選び、お気に入りを保存できます。",
       "features": [
         [
           "すべての物語を収録",
-          "3.0ではアプリ購入に全作品が含まれ、アプリ内課金はありません。既存ユーザーも利用できます。"
+          "一度の購入ですべての絵本と機能を利用できます。サブスクリプション、アプリ内課金、広告はありません。すでにお持ちの方も引き続きすべての機能を利用できます。"
         ],
         [
           "大好きな家族の声",
@@ -360,7 +360,7 @@ const C={
     },
     "privacy": {
       "title": "プライバシーポリシー",
-      "intro": "2026年11月25日更新。3.0の規定は3.0以降のインストール時に適用されます。旧版の項目は過去の処理を説明します。保護者向けのアプリで子どものアカウントは不要です。",
+      "intro": "2026年12月12日更新。3.0の規定は3.0以降のインストール時に適用されます。旧版の項目は過去の処理を説明します。保護者向けのアプリで子どものアカウントは不要です。",
       "sections": [
         [
           "端末内の情報",
@@ -402,7 +402,7 @@ const C={
         ],
         [
           "既存ユーザーと購読",
-          "3.0は既存ユーザーに再購入を求めません。更新だけでは以前の購読は解約されません。設定 > Apple Account > サブスクリプションで管理してください。請求や返金はAppleが判断します。旧版では購入の復元が表示される場合があります。"
+          "すでにお持ちの方は、同じApple Accountでアプリをアップデートしてください。再購入は不要です。Annual PremiumとLifetime Premiumの販売は終了しました。以前の購読期間は「設定」でApple Accountを選び、「サブスクリプション」で確認できます。請求や返金はAppleが取り扱います。"
         ],
         [
           "機種変更",
@@ -424,7 +424,7 @@ const C={
         ],
         [
           "購入とアクセス",
-          "3.0はアプリ購入に全作品とツールを含み、アプリ内課金はありません。Appleの現地価格が適用されます。既存ユーザーは再購入不要です。更新だけでは以前の購読は解約されません。"
+          "地域ごとの買い切り価格はApp Storeに表示されます。すべての絵本と就寝前の機能が含まれます。既存のユーザーは引き続き利用できます。過去の購入には購入時の条件が適用されます。"
         ],
         [
           "録音と保護者",
@@ -442,9 +442,9 @@ const C={
     }
   }
 };
-const page=document.body.dataset.page||"home";const params=new URLSearchParams(location.search);const requested=params.get("lang")||((navigator.language||"en").split("-")[0]);const locale=C[requested]?requested:"en";const t=C[locale];document.documentElement.lang=locale;
+const page=document.body.dataset.page||"home";const params=new URLSearchParams(location.search);const requested=params.get("lang")||((navigator.language||"en").split("-")[0]);const locale=Object.hasOwn(C, requested) ? requested : "en";const t=C[locale];document.documentElement.lang=locale;
 const base=page==="home"?"./":"../";const routes=["","privacy/","support/","terms/"];const nav=routes.map((route,index)=>`<a class="${(page==="home"?index===0:page===route.replace("/",""))?"active":""}" href="${base}${route}?lang=${locale}">${t.nav[index]}</a>`).join("");
 function sections(items){return `<div class="sections">${items.map(([heading,body])=>`<section><h2>${heading}</h2><p>${body}</p></section>`).join("")}</div>`}
-function documentPage(kind){const content=t[kind];const extra=kind==="terms"?`<aside class="contact"><a href="${appleEULA}" rel="noreferrer">Apple Standard EULA ↗</a></aside>`:`<aside class="contact"><h2>${supportEmail}</h2><a href="mailto:${supportEmail}?subject=BabyStories%20${kind}">Email</a></aside>`;return `<article class="document"><p class="eyebrow">BABYSTORIES</p><h1>${content.title}</h1><p class="document-intro">${content.intro}</p>${kind==="privacy"?'<p class="updated">Updated November 25, 2026</p>':""}${sections(content.sections)}${extra}</article>`}
-function home(){return `<section class="hero"><div><p class="eyebrow">${t.home.eye}</p><h1>${t.home.title}</h1><p class="lede">${t.home.intro}</p><div class="actions"><a class="button primary" href="privacy/?lang=${locale}">${t.nav[1]}</a><a class="button secondary" href="support/?lang=${locale}">${t.nav[2]}</a></div></div><div class="book" aria-hidden="true"><div class="moon"></div><span class="star one">✦</span><span class="star two">✦</span><div class="page left"></div><div class="page right"></div></div></section><section class="features">${t.home.features.map(([heading,body])=>`<article class="card"><h2>${heading}</h2><p>${body}</p></article>`).join("")}</section>`}
-document.title=`${page==="home"?"BabyStories":t[page].title} — BabyStories`;document.getElementById("app").innerHTML=`<div class="shell"><header class="topbar"><a class="brand" href="${base}?lang=${locale}"><span class="mark">B</span>BabyStories</a><nav class="nav">${nav}<select class="language" aria-label="Language" onchange="location.search='?lang='+this.value">${Object.entries(C).map(([key,value])=>`<option value="${key}" ${key===locale?"selected":""}>${value.language}</option>`).join("")}</select></nav></header><main>${page==="home"?home():documentPage(page)}</main><footer class="footer"><span>© 2026 Michael Abadi Santoso</span><span>No analytics · No cookies · ${supportEmail}</span></footer></div>`;
+function documentPage(kind){const content=t[kind];const extra=kind==="terms"?`<aside class="contact"><a href="${appleEULA}" rel="noreferrer">Apple Standard EULA ↗</a></aside>`:`<aside class="contact"><h2>${supportEmail}</h2><a href="mailto:${supportEmail}?subject=BabyStories%20${kind}">Email</a></aside>`;return `<article class="document"><p class="eyebrow">BABYSTORIES</p><h1>${content.title}</h1><p class="document-intro">${content.intro}</p>${sections(content.sections)}${extra}</article>`}
+function home(){return `<section class="hero"><div><p class="eyebrow">${t.home.eye}</p><h1>${t.home.title}</h1><p class="lede">${t.home.intro}</p><div class="actions"><a class="button primary" href="https://apps.apple.com/app/id6799599396" rel="noreferrer">App Store ↗</a><a class="button secondary" href="support/?lang=${locale}">${t.nav[2]}</a></div></div><div class="books" aria-hidden="true"><img src="assets/book-058.webp" alt=""><img src="assets/book-001.webp" alt=""><img src="assets/book-062.webp" alt=""></div></section><section class="features">${t.home.features.map(([heading,body])=>`<article class="card"><h2>${heading}</h2><p>${body}</p></article>`).join("")}</section>`}
+document.title=`${page==="home"?"BabyStories":t[page].title} — BabyStories`;document.getElementById("app").innerHTML=`<div class="shell"><header class="topbar"><a class="brand" href="${base}?lang=${locale}"><span class="mark">B</span>BabyStories</a><nav class="nav">${nav}<select class="language" aria-label="Language" onchange="location.search='?lang='+this.value">${Object.entries(C).map(([key,value])=>`<option value="${key}" ${key===locale?"selected":""}>${value.language}</option>`).join("")}</select></nav></header><main>${page==="home"?home():documentPage(page)}</main><footer class="footer"><span>© 2026 Michael Abadi Santoso</span><span>${supportEmail}</span></footer></div>`;
